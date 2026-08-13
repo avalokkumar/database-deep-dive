@@ -1,3 +1,5 @@
+
+
 # Database Concepts Learning Guide
 
 A comprehensive, hands-on guide to database concepts covering everything from fundamentals to advanced topics. Each topic includes detailed lessons, visual diagrams, and practical code examples.
@@ -148,6 +150,13 @@ brew services start redis
 brew tap mongodb/brew
 brew install mongodb-community
 brew services start mongodb-community
+```
+
+**Neo4j**:
+```bash
+# macOS
+brew install neo4j
+brew services start neo4j
 ```
 
 ## 🚀 Quick Start
